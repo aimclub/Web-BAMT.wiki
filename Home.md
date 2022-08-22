@@ -1,0 +1,1 @@
+Web-BAMT is a web service that allows you to train Bayesian networks on demonstration examples on data of various nature.
