@@ -1,0 +1,1 @@
+Here scheme of the project structure
