@@ -4,12 +4,14 @@
 
 The data set contains 9 variables with 442 samples. The target variable for prediction in the following example is 'Depth'. The variable is also used to visually evaluate sampling quality via distribution plot.
 
-The following combinations of hyperparameters will be reviewed in this example:
+This and the next example consider the following combinations of hyperparameters used for Bayesian network learning:
 
 * K2 metric;
 * K2 metric with gaussian mixtures (GMM);
 * K2 metric with GMM and logit nodes;
 * K2 with initial structure. 
+
+All the examples are executed using cross-validation.
 
 ## K2 metric sampling example
 
@@ -29,3 +31,7 @@ The following combinations of hyperparameters will be reviewed in this example:
 
 
 # Social data example
+
+The second example is similar to the previous one, but carried out on different data set. Social data set consists of 30000 anonymous bank records with 9 variables each, bayesian networks were learnt on a sample with 2000 records. 
+
+ 
