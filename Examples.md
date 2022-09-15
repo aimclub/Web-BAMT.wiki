@@ -121,6 +121,8 @@ The second example is similar to the previous one, but carried out on different 
 
 ## Sampling 
 
+The code used to sample from social data set is identical to the geological dataset.
+
 ### K2 metric sampling example
 
 <img width="335" alt="K2 social" src="https://user-images.githubusercontent.com/86363785/188191646-df3db0d2-a3fb-44f5-b6ae-db821270c832.png">
